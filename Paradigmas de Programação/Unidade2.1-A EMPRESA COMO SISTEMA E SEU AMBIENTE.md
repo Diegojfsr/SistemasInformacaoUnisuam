@@ -84,22 +84,29 @@ No vídeo a seguir, iniciamos essa discussão.
 ##### Questão 1
 A Revolução Industrial foi um marco nos arranjos de produção, alterando drasticamente a forma como os bens eram produzidos. Sobre esse período, é correto afirmar:
 Selecione a resposta:
-
-
-
+a. Foi marcado pela falta de especialização nas atividades. Cada trabalhador produzia todas as etapas de um produto, do início ao fim.
+b. A industrialização provocou um aumento nos preços dos bens que eram ofertados à população.
+c. Na prática, houve pouca alteração nas rotinas de produção, sendo a principal mudança a inserção de algumas máquinas que substituíam o trabalho manual.
+d. As fábricas começaram a ser vistas como um sistema, em que cada funcionário ficava responsável por uma parte do processo, o que tornou a produção mais rápida e, consequentemente, mais barata.
+e. Um traço característico foi a redução no número de vagas de emprego e no tamanho das empresas.
 
 #### Questão 2
 Existem ligeiras diferenças nas abordagens de gestão de processos e gestão por processos. Grosseiramente, poderíamos resumir dizendo que a gestão de processos tem um foco nas tarefas e atividades executadas na organização, e que a gestão por processos tem uma visão mais sistêmica, que não olha só para a atividade, mas, adapta as estruturas organizacionais para melhor atender a esses processos. No entanto, ambas têm vínculos, como:
 Selecione a resposta:
-
-
-
+a. A organização por processos elimina a necessidade de monitoramento das atividades organizacionais.
+b. A gestão por processos exerce impacto limitado nas atividades operacionais do negócio. Assim, as atividades estratégicas não fazem parte da gestão por processos.
+c. Quando falamos de gestão de processos, devemos ter claro que se trata dos processos operacionais de fabricação. Os demais processos, como as atividades administrativas e financeiras, não podem ser tratados da mesma forma.
+d. A organização orientada por processos precisa, necessariamente, de processos bem monitorados, caso contrário inviabiliza a possibilidade de tê-los funcionando eficientemente de forma sistêmica.
+e. A gestão por processos garante uma visão sistêmica, porém não promove impactos sobre custos ou lucratividade da organização.
 
 #### Questão 3
 A evolução do mercado mundial, possível por uma série de fatores, como ambientes políticos estáveis, avanço nas tecnologias de informação e a digitalização dos processos, vem possibilitando que as empresas se tornem sistemas mais complexos, ocasionando um distanciamento gradual entre a propriedade das empresas e sua gestão. Isso permite, por exemplo, que um proprietário chinês tenha uma empresa em São Paulo onde só trabalhem brasileiros. Sobre os desafios de governança que esse modelo apresenta, qual das alternativas a seguir está correta?
 Selecione a resposta:
-
-
+a. Em razão da maior complexidade dos negócios, os controles internos integrantes das práticas de governança são capazes de promover a proteção dos ativos da organização apenas contra perdas derivadas de ações intencionais.
+b. A contraposição de interesses entre as partes é conhecida como conflito de agentes e se caracteriza pelas diferentes necessidades existentes entre a empresa e os clientes.
+c. Um dos benefícios centrais das práticas de governança é equalizar os interesses de administradores e direção ou investidores acionistas.
+d. As práticas de governança se concentram principalmente nas questões contábeis do negócio.
+e. Com o aumento no tamanho das organizações e a dispersão da propriedade, surgiu a necessidade de controle interno além do âmbito financeiro-contábil, bem como de gestão do negócio. Com isso, os controles internos substituíram de maneira satisfatória as práticas de governança.
 
 
 #### Questão 4
@@ -107,14 +114,19 @@ O IBGC (Instituto Brasileiro de Governança Corporativa) é uma das mais atuante
 "Os agentes de governança têm responsabilidade em assegurar que toda a organização esteja em conformidade com os seus princípios e valores, refletidos em políticas, procedimentos e normas internas, e com as leis e os dispositivos regulatórios a que esteja submetida."
 Essa afirmação está diretamente relacionada com:
 Selecione a resposta:
-
-
-
+a. A atuação das auditorias externas.
+b. As atribuições do conselho fiscal.
+c. O sistema de conformidade (compliance) da organização.
+d. O presidente do conselho de administração.
+e. O direito dos acionistas minoritários.
 #### Questão 5
 O Relatório Coso consiste em parecer norteador das práticas de controle interno utilizado como modelo de referência por organizações de diversos países, com a intenção de prevenir e evitar fraudes nos procedimentos e processos internos das empresas. Partindo de suas recomendações, é verdadeiro afirmar:
 Selecione a resposta:
-
-
+a. O controle interno é considerado um fim em si mesmo.
+b. O controle interno é visto como uma carga burocrática inevitável imposta pelos organismos reguladores.
+c. A responsabilidade pelos controles é atribuída aos manuais de procedimentos que orientam os controles internos.
+d. O grau de segurança viabilizado pelo sistema de controle é total e absoluto.
+e. O controle interno é composto por cinco elementos interligados, entre os quais está o entorno (ou ambiente) do controle.
 
 ## Na prática
 

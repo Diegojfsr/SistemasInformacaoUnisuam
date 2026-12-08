@@ -75,31 +75,48 @@ A Dica do Professor sintetiza quais são e para que servem os pilares fundamenta
 #### Questão 1
 Um conflito de interesses bastante comum em mercados emergentes, em que a concentração acionária é geralmente alta, ocorre entre acionistas controladores (aqueles que detêm a maioria dos votos em assembleia) e acionistas minoritários. Nesse contexto, assinale o pilar ou princípio básico que versa sobre o tratamento justo e isonômico de todos os sócios:
 Selecione a resposta:
-
-
+a. Prestação de contas (accountability).
+b. Equidade.
+c. Transparência.
+d. Diligência.
+e. Responsabilidade corporativa.
 
 #### Questão 2
 Uma empresa que adote os pilares de sustentação da governança corporativa como base para o seu sistema de governança deverá ter:
 Selecione a resposta:
-
-
+a. Maior evasão fiscal.
+b. Aumento do custo de capital.
+c. Redução do custo de capital.
+d. Mais conflitos de agência.
+e. Menor liquidez das ações.
 
 #### Questão 3
 Os pilares de governança corporativa visam, dentre outros aspectos, a ............. os conflitos de interesses entre as partes interessadas, a ................ o grau de informações relevantes disponibilizadas ao mercado e, por fim, a .................. o valor e a longevidade da organização.
 Assinale a alternativa que completa corretamente a frase acima.
 Selecione a resposta:
-
-
+a. Reduzir; aumentar; minimizar.
+b. Aumentar; reduzir; maximizar.
+c. Reduzir; reduzir; maximizar.
+d. Aumentar; reduzir; minimizar.
+e. Reduzir; aumentar; maximizar.
 #### Questão 4
 As evidências empíricas no Brasil, conforme sintetizadas por Leal (2014), indicam que a qualidade das práticas de governança corporativa no ambiente empresarial resulta em:
 Selecione a resposta:
+a. Maior valor de mercado ou melhora no desempenho financeiro.
+b. Maior tamanho do ativo total ou redução no endividamento líquido.
+c. Menor valor de mercado ou redução no endividamento líquido.
+d. Maior ativo circulante ou melhora nas margens de lucro.
+e. Maior valor de mercado ou maior probabilidade de sobrevivência.
 
 
 #### Questão 5
 Um dos quatro pilares de sustentação da governança corporativa é:
 Selecione a resposta:
-
-
+a. Sinergia.
+b. Liderança.
+c. Melhoramento contínuo.
+d. Prestação de contas.
+e. Ética nos negócios.
 
 
 ## Na prática

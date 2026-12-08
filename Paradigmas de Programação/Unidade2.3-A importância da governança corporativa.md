@@ -77,28 +77,48 @@ A Governança Corporativa se traduz em grandes benefícios para os negócios. No
 ##### Questão 1
 Qual o Stakeholder prioritário para a Governança Corporativa?
 Selecione a resposta:
-
+a. Funcionários.
+b. Concorrentes.
+c. Acionistas.
+d. Poder Público.
+e. Intermediários.
 
 #### Questão 2
 Qual das alternativas apresenta três importantes tópicos para o embasamento da Governança Corporativa?
 Selecione a resposta:
-
+a. Concepção estratégica, relação com stakeholders e ampliação da performance.
+b. Política de preços agressiva, relação com stakeholders e ampliação da performance.
+c. Concepção estratégica, relação com stakeholders e foco no cliente.
+d. Relacionamento com cliente, controle de custos austero e concepção estratégica.
+e. Orientação de mercado, gestão da concorrência e relacionamento com stakeholders.
 
 #### Questão 3
 A partir das definições de Kaplan e Norton (1997), as medidas de desempenho organizacional são enfatizadas considerando quatro dimensões que os autores chamam de perspectivas. Quais são elas?
 Selecione a resposta:
-
-
+a. a) financeira; b) clientes; c) processos; d) aprendizado e conhecimento.
+b. a) financeira; b) clientes; c) stakeholder; d) aprendizado e conhecimento.
+c. a) financeira; b) clientes; c) inovação; d) processos.
+d. a) sustentabilidade; b) clientes; c) processos; d) aprendizado e conhecimento.
+e. a) mercadológica; b) clientes; c) processos; d) sustentabilidade.
 
 #### Questão 4
 A visão de Kaplan e Norton (1997), compartilhada e complementada também por outros autores, considera que a sobrevivência de uma organização depende especificamente de:
 Selecione a resposta:
-
-
+a. Um planejamento estratégico bem definido.
+b. Uma gestão financeira adequada.
+c. Uma permanente análise da concorrência.
+d. Um sistema de gestão e medição de desempenho com base na definição das estratégias.
+e. Um controle de custos austero.
 
 #### Questão 5
 Harrington (1993) alega que as medições devem ser baseadas principalmente na eficiência e na eficácia. De acordo com o autor, a alternativa que melhor representa a definição conjunta desses dois termos é:
 Selecione a resposta:
+a. A eficácia diz respeito à gestão operacional da organização, especificamente no que concerne ao alcance de resultados operacionais e à eficiência a aspectos de Governança Corporativa, com relação à distribuição de lucros para os acionistas.
+b. A eficiência aborda aspectos da concorrência em todos os níveis, desde a concorrência local até a concorrência global, que cada vez mais assola as organizações. A eficácia aborda a questão da performance organizacional interna.
+c. A eficiência remete à relação com stakeholders e seus desdobramentos junto às diferentes partes interessadas da organização, e a eficácia, ao nível de influência junto aos shakeholders, ou seja, acionistas.
+d. A eficiência faz alusão à perfomance financeira da organização no que tange ao alcance dos resultados estipulados e ao controle orçamentário, e a eficácia, ao cumprimento de metas.
+e. A eficiência se refere à utilização dos recursos demandados pela atividade para a geração da saída do processo. Já a eficácia indica o quanto a(s) saída(s) da(s) atividade(s) satisfaz(em) as expectativas do cliente.
+
 
 
 

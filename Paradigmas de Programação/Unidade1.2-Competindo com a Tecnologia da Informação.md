@@ -151,7 +151,11 @@ Nesta Dica do Professor, você vai ver como as empresas podem interpretar essas 
 #### Questão 1
 A competitividade em um setor é determinada por cinco forças: rivalidade entre concorrentes, ameaça de novos entrantes, produtos substitutos, poder dos clientes e poder dos fornecedores. Para enfrentarem essas forças, as organizações devem adotar estratégias que fortaleçam sua posição no mercado. Empresas que desejam manter ou ampliar sua participação de mercado podem optar por diferentes estratégias competitivas, como liderança em custos, diferenciação, inovação, crescimento e alianças. Essas estratégias são escolhidas com base nos objetivos da empresa e nas condições do ambiente competitivo.
 Considere as descrições a seguir sobre estratégias competitivas e assinale a alternativa correta.
-
+a. Investir em fusões e aquisições é uma prática típica das organizações que buscam inovar por meio de novos produtos e tecnologias.
+b. A formação de parcerias estratégicas com outras empresas é uma forma de desenvolver diferenciais exclusivos e produtos inovadores.
+c. Reduzir preços por meio do corte de custos de produção caracteriza a estratégia de diferenciação no mercado.
+d. Criar produtos com características únicas e alto valor percebido define a estratégia de liderança em custos.
+e. Entrar em novos mercados e ampliar a linha de produtos são formas de aplicar a estratégia de crescimento empresarial.
 
 #### Questão 2
 No ambiente empresarial competitivo, a TI tem papel estratégico. Seu uso adequado pode apoiar diferentes abordagens competitivas, como aliança, crescimento, inovação, liderança em custos e diferenciação. A escolha da estratégia a ser seguida depende dos objetivos da empresa e do uso que ela faz das tecnologias disponíveis.
@@ -163,8 +167,11 @@ II. O uso de tecnologias digitais permite a formação de redes colaborativas co
 III. A adoção de sistemas de informação pode facilitar o ingresso da organização em novas regiões ou países, alinhando-se à estratégia de crescimento.
 É correto o que se afirma apenas em:
 Selecione a resposta:
-
-
+a. I e II.
+b. I e III.
+c. II e III.
+d. I.
+e. I, II e III.
 
 #### Questão 3
 Mais do que um conjunto de ferramentas operacionais, a TI pode exercer um papel estratégico nas organizações, contribuindo diretamente para o alcance de seus objetivos e diferenciação no mercado. Para isso, é necessário que a TI esteja alinhada às decisões de negócio e às metas organizacionais.
@@ -172,7 +179,15 @@ Analise o caso descrito a seguir:
 Uma empresa iniciou um processo de reformulação de sua governança de TI para garantir que os investimentos em tecnologia estivessem realmente apoiando seus planos estratégicos de expansão, eficiência e inovação.
 Analise as afirmações a seguir sobre o alinhamento estratégico entre TI e negócio e assinale a alternativa correta.
 Selecione a resposta:
+a. A atuação da TI deve focar exclusivamente no atendimento aos principais clientes, especialmente aqueles que geram maior retorno financeiro para a empresa.
 
+b. A administração da TI precisa estar conectada às metas da organização, com decisões conscientes sobre investimentos e métodos para verificar o impacto das ações.
+
+c.  Os sistemas de informação corporativos não oferecem segurança e consistência suficientes para sustentar decisões que envolvam planejamento estratégico.
+
+d. A integração entre TI e planejamento organizacional deve concentrar-se apenas nas áreas consideradas mais lucrativas, devido aos altos custos envolvidos.
+
+e. O alinhamento entre a TI e os objetivos empresariais visa a eliminar a competição no setor, com produtos superiores que inviabilizem a presença de concorrentes.
 
 
 #### Questão 4
@@ -185,9 +200,11 @@ II. A reestruturação de processos empresariais envolve mudanças significativa
 III. A TI pode tornar os processos internos mais eficazes, ainda que não interfira diretamente na comunicação entre os profissionais da empresa.
 É correto o que se afirma apenas em:
 Selecione a resposta:
-
-
-
+a. I.
+b. II.
+c. III.
+d. II e III.
+e. I e III.
 #### Questão 5
 As organizações podem adotar diferentes estratégias competitivas, de acordo com suas metas e seus diferenciais. A estratégia de diferenciação visa a destacar produtos ou serviços com características únicas e percebidas como valiosas pelo cliente. A TI pode contribuir para essa diferenciação, ao possibilitar personalização, agilidade e inovações nos processos e na entrega de valor.
 Analise o caso descrito a seguir:
@@ -198,9 +215,11 @@ PORQUE
 II. A estratégia de diferenciação é sempre a mais recomendada quando se busca alinhar a tecnologia da informação aos objetivos de negócio.
 Com base nessa relação, conclui-se que:
 Selecione a resposta:
-
-
-
+a. as asserções I e II são verdadeiras, e a II é uma justificativa da I.
+b. as asserções I e II são verdadeiras, mas a II não é uma justificativa da I.
+c. a asserção I é verdadeira, e a II é falsa.
+d. a asserção I é falsa, e a II é verdadeira.
+e. as asserções I e II são proposições falsas.
 ## Na prática
 A análise de dados tem-se consolidado como uma das ferramentas mais poderosas para apoiar a gestão em diferentes áreas do conhecimento (Hoek, 2024). Em um cenário em que as organizações produzem diariamente enormes quantidades de informações, a capacidade de transformar esses dados em conhecimento estratégico representa um diferencial competitivo importante (Pettinger et al., 2022). Empresas e instituições que dominam esse processo conseguem reduzir custos, otimizar processos, aumentar a eficiência de suas operações e, principalmente, oferecer melhores experiências aos usuários e clientes.
 

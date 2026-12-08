@@ -158,26 +158,41 @@ A distinção entre dados, informação e conhecimento é essencial para o uso e
 Uma empresa registra diariamente os dados de suas vendas, analisa esses dados para identificar padrões de consumo e, com base nessas análises, desenvolve estratégias de marketing personalizadas.
 Qual alternativa descreve corretamente o processo de transformação conceitual que ocorre entre dados, informação e conhecimento nesse contexto?
 Selecione a resposta:
+a. Os dados representam um conjunto estruturado das estratégias criadas, a informação é o registro bruto das vendas, já o conhecimento é a interpretação dos padrões de consumo.
 
+b. Dados são os registros brutos das vendas, a informação corresponde à análise desses registros, e o conhecimento é a aplicação estratégica das conclusões obtidas.
+
+c. Os dados correspondem à previsão de vendas, a informação é a listagem dos produtos vendidos e o conhecimento é a interpretação dos resultados para gerar relatórios.
+
+d. Dados são as decisões de marketing, a informação é a filtragem dos produtos mais vendidos e o conhecimento é o registro digital do histórico de vendas.
+
+e. Dados representam a interpretação dos resultados, a informação é a execução das estratégias e o conhecimento é o registro em banco de dados.
 
 #### Questão 2
 A adoção de recursos tecnológicos em processos internos transforma profundamente a dinâmica operacional de uma empresa. No entanto, nem todo investimento em TI se traduz automaticamente em ganho de produtividade ou eficiência. Diante disso, analise este cenário:
 Uma empresa do setor logístico implantou um sistema de rastreamento em tempo real, o que permitiu que clientes acompanhem suas entregas pelo site.
 Assinale a alternativa que evidencia o impacto positivo dessa tecnologia nas operações de negócios.
 Selecione a resposta:
+a. Aumento da satisfação do cliente devido à transparência no processo e redução do número de consultas ao suporte.
 
+b. Facilitação dos rastreamentos das entregas por meio da substituição dos caminhões antigos por modelos com GPS integrado.
 
+c. Maior agilidade no tratamento das informações de rastreamento a partir de melhoria da capacidade de processamento no escritório administrativo.
 
+d. Interação com os clientes melhorada pelas redes sociais, com a integração do sistema de rastreamento com ações de marketing digital.
 
-
+e. Garantia de estabilidade e confiança no acesso ao sistema de rastreamento pelos clientes pelo reforço da segurança da rede interna com firewall.
 #### Questão 3
 Métricas bem-definidas permitem avaliar se a tecnologia da informação está contribuindo para atingir os objetivos estratégicos da organização. Indicadores como tempo de resposta, disponibilidade e taxa de erros são fundamentais para identificar gargalos e propor melhorias. Assim, considere o seguinte:
 Uma empresa de comércio eletrônico utiliza métricas de TI para avaliar o desempenho de seu site.
 Qual métrica é mais adequada para medir a disponibilidade do sistema e seu impacto no sucesso do negócio?
 Selecione a resposta:
 
-
-
+a. Taxa de conversão de vendas.
+b. Tempo médio de carregamento das páginas.
+c. Porcentagem de uptime mensal do servidor.
+d. Número de novos clientes cadastrados.
+e. Custo médio por clique em campanhas digitais.
 
 #### Questão 4
 Métricas de TI são ferramentas essenciais para mensurar desempenho, otimizar recursos e alinhar tecnologia e estratégia. O entendimento preciso dessas métricas é indispensável para o sucesso organizacional.
@@ -190,9 +205,11 @@ Classifique como V (verdadeiro) ou F (falso) as afirmações a seguir sobre mét
 Agora, assinale a alternativa que apresenta a sequência correta.
 Selecione a resposta:
 
-
-
-
+a. F — V — V — V — F.
+b. V — V — F — V — F.
+c. F — V — F — F — V.
+d. V — V — F — F — F.
+e. V — F — V — V — F.
 
 #### Questão 5
 Compreender os conceitos essenciais da tecnologia da informação é fundamental para seu uso estratégico nas organizações. Essa compreensão envolve conhecer a função de cada componente e a forma como interagem para transformar dados em informação útil.
@@ -204,10 +221,11 @@ IV. A infraestrutura tecnológica de uma empresa tem relação com a definição
 V. A rede de computadores permite compartilhar recursos e informações entre diferentes dispositivos.
 Agora, assinale a alternativa que apresenta somente as afirmações corretas:
 Selecione a resposta:
-
-
-
-
+a. I, III, V.
+b. II e IV.
+c. I  e IV.
+d. II, III e V.
+e. II, IV e V.
 
 ## Na prática
 

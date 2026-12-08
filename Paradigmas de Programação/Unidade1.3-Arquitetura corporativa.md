@@ -81,8 +81,15 @@ Neste vídeo iremos apresentar os conceitos básicos relacionados à arquitetura
 #### Questão 1
 A arquitetura corporativa está no centro da maioria das capacidades operacionais da empresa. Desse modo, as mudanças na TI levam a mudanças fundamentais na forma como as empresas operam. Uma vez que muitas empresas dependem dessas tecnologias, já não é mais apenas agradável contar com a TI como simples agregação de valor; a TI tornou-se vital. Analise as afirmações sobre arquitetura corporativa e identifique a CORRETA:
 Selecione a resposta:
+a. A arquitetura corporativa normalmente gera redução de custos nas empresas, porém causa falta de padronização dos sistemas de hardware e software.
 
+b. A arquitetura de aplicação é um dos três componentes fundamentais das arquiteturas corporativas.
 
+c. O arquiteto corporativo é o profissional responsável pela codificação dos softwares utilizados pela empresa e por seus profissionais.
+
+d. O objetivo da arquitetura corporativa é desenvolver softwares internamente com maior qualidade e rapidez.
+
+e. Serviços Web e Sistemas Abertos são áreas pertencentes ao componente da arquitetura corporativa chamado “Arquitetura da informação”.
 
 #### Questão 2
 A arquitetura de infraestrutura inclui o equipamento de hardware, software e de telecomunicações que, quando combinados, fornecem uma base capaz de apoiar as metas da organização. Assim como as mudanças organizacionais, seus sistemas devem permitir mudanças para sustentar operações. Os sistemas que não conseguem se adaptar às mudanças organizacionais podem prejudicar bastante a capacidade de operação da empresa.
@@ -92,16 +99,24 @@ II. A disponibilidade garante que todos os sistemas estejam funcionando corretam
 III. O desempenho se refere a quanto um sistema pode se adaptar em caso de grande demanda.
 Está CORRETO SOMENTE o que se afirma em:
 Selecione a resposta:
-
-
-
+a. I.
+b. II.
+c. III.
+d. II e III.
+e. I e II.
 
 #### Questão 3
 A arquitetura de aplicação determina como os aplicativos integram-se e relacionam-se entre si. Os avanços na integração da tecnologia – principalmente serviços web e sistemas abertos – estão proporcionando novas formas para projetar arquiteturas corporativas mais ágeis e mais responsivas, que oferecem o tipo de valor que as empresas necessitam. Com essas novas arquiteturas, a TI pode criar recursos de negócios de forma mais rápida e mais barata. Considerando as características básicas da arquitetura de aplicação, identifique a afirmação CORRETA:
 Selecione a resposta:
+a. A integração de sistemas abertos é projetada para criar condições de divulgação dos produtos da empresa nas redes sociais modernas.
 
+b. A interoperabilidade é a capacidade de dois ou mais sistemas de computadores compartilharem dados e recursos, caso eles sejam feitos pelo mesmo fabricante.
 
+c. Código aberto se refere à capacidade que determinados programas apresentam de realizar modificações automáticas em caso de acessos indevidos.
 
+d. Os serviços web abrangem todas as tecnologias que são usadas para transmitir e processar informação por meio de uma rede, mais especificamente a internet.
+
+e. Um sistema aberto é um termo geral e amplo que descreve softwares que são distribuídos sem custos e com o código-fonte disponibilizado em conjunto.
 
 #### Questão 4
 A Arquitetura Orientada a Serviços - Service Oriented Architecture (SOA) é uma abordagem arquitetural da TI orientada aos negócios. Um de seus papéis é sustentar a integração de um negócio como serviços (ou tarefas) conectados ou interativos. A SOA auxilia as empresas a inovar a partir da garantia de que os sistemas podem se adaptar para suportar as rápidas necessidades dos negócios. Dessa forma, analise as afirmações a seguir que tratam a respeito da SOA:
@@ -110,20 +125,25 @@ II. Em termos práticos, um dos problemas de negócio que a SOA ainda não conse
 III. A SOA, com sua natureza flexível, possibilita que as empresas se conectem a novos serviços ou melhorem os serviços existentes de forma granular.
 Está CORRETO SOMENTE o que se afirma em:
 Selecione a resposta:
-
-
-
-
-
+a. I.
+b. II.
+c. III.
+d. I e II.
+e. II e III.
 
 #### Questão 5
 A virtualização é uma estrutura de divisão dos recursos de um computador em vários ambientes de execução. É uma forma de aumentar os recursos físicos para maximizar investimento em hardware. Geralmente, esse processo é feito com um software de virtualização rodando em uma unidade física que imita múltiplos hardwares.
 Analise os itens a seguir sobre virtualização e identifique a afirmação CORRETA:
 Selecione a resposta:
+a. A tecnologia de máquina virtual, responsável pelo sistema de virtualização de servidores, foi inicialmente trabalhada a partir do ano 2000.
 
+b. A virtualização promove grande reaproveitamento de recursos computacionais em uma empresa, no entanto aumenta o consumo de energia dos data centers corporativos.
 
+c. Em qualquer ambiente de utilização, as tecnologias de virtualização garantem redução de custos, motivo pelo qual vêm sendo amplamente adotadas pelas empresas.
 
+d. Em um ambiente virtualizado, as funções lógicas da computação, armazenamento e rede são separadas de suas funções físicas.
 
+e. O ponto negativo da virtualização é que ela torna a arquitetura de TI mais complexa.
 
 ## Na prática
 

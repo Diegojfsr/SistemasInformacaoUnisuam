@@ -139,26 +139,29 @@ PORQUE
 II. A partir do momento em que são instalados no ambiente corporativo, os sistemas baseados em IA passam a ser responsáveis por toda e qualquer decisão tomada em nível estratégico.
 A respeito dessas asserções, assinale a alternativa correta.
 Selecione a resposta:
-
-
-
+a. A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+b. A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+c. As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.
+d. As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.
+e. Tanto a asserção I quanto a asserção II são proposições falsas.
 #### Questão 2
 O objetivo central da inteligência artificial (IA) é imitar capacidades e comportamentos humanos em arquiteturas computacionais, organizando-se em três pilares fundamentais: a ciência cognitiva, as interfaces naturais e a robótica. Cada um desses domínios fornece ferramentas especializadas que permitem aos sistemas de informação processar dados, interagir com usuários e executar tarefas motoras, traduzindo a complexidade do raciocínio e da percepção humana em execuções técnicas eficientes e integradas.
 Analise os itens a seguir e assinale a alternativa que apresenta somente exemplos de aplicações da ciência cognitiva. 
 Selecione a resposta:
-
-
-
-
+a. Sistemas de aprendizagem, algoritmos genéticos e redes neurais artificiais.
+b. Lógica fuzzy, locomoção e navegação.
+c. Linguagem natural, reconhecimento da voz e realidade virtual.
+d. Percepção visual, tato e destreza.
+e. Agentes inteligentes, sistemas especialistas e interfaces multissensoriais.
 #### Questão 3
 A evolução da IA impulsionou o desenvolvimento de sistemas de aprendizado de máquina e aprendizado profundo especializados no reconhecimento de padrões complexos. Esses algoritmos estruturam-se em camadas de processamento (entrada, ocultas e saída), ompostas por nós que funcionam de maneira análoga a interruptores biológicos, ativando-se conforme a alimentação dos dados. Nesse fluxo sequencial, a saída de cada camada torna-se instantaneamente a entrada para a camada subsequente, permitindo que a informação seja refinada progressivamente desde a recepção dos dados iniciais até o resultado final. Seus algoritmos também dependem de dados de treinamento para aprender e melhorar sua precisão ao longo do tempo.
 Qual tecnologia IA está sendo mencionada aqui?​​​​​​​
 Selecione a resposta:
-
-
-
-
-
+a. Sistema de lógica fuzzy.
+b. Algoritmos genéticos.
+c. Robótica.
+d. Realidade virtual.
+e. Redes neurais artificiais.
 #### Questão 4
 A inteligência artificial (IA) consolidou-se como um pilar de transformação digital nas organizações contemporâneas, simulando processos cognitivos como o raciocínio e a aprendizagem para otimizar a tomada de decisão estratégica. No ambiente corporativo, a aplicação dessas ferramentas abrange diversos domínios funcionais.
 Sobre a aplicação de tecnologias de IA no ambiente organizacional, analise as afirmações a seguir.
@@ -167,10 +170,11 @@ II. Os algoritmos genéticos são utilizados pelas empresas para resolver desafi
 III. A realidade virtual, quando integrada a sistemas inteligentes, é empregada em treinamentos corporativos imersivos, permitindo simulações de voos para treinamento de pilotos, minimizando riscos operacionais e custos.
 É correto o que se afirma em:
 Selecione a resposta:
-
-
-
-
+a. I e III, apenas.
+b. I, II e III.
+c. I, apenas.
+d. I e II, apenas.
+e. II e III, apenas.
 #### Questão 5
 A inteligência artificial (IA) atua como um pilar de inovação nas organizações ao buscar replicar ou simular a inteligência humana em máquinas. Entre suas áreas de aplicação, destaca-se a de interfaces naturais, em que a realidade virtual apresenta-se como uma de suas tecnologias. 
 Sobre a aplicação e as características da tecnologia de realidade virtual nas empresas, analise as afirmações a seguir.
@@ -179,11 +183,11 @@ II. Por ser uma tecnologia de interface voltada exclusivamente para o entretenim
 III. No ambiente corporativo, casos de sucesso incluem a empresa Mitchell, que utiliza óculos de realidade virtual para reparo de carros sem manuais impressos, e a Kellogg's, que utilizou a realidade virtual com rastreamento ocular para reduzir o tempo e custo de pesquisas de mercado.
 É correto o que se afirma em:
 Selecione a resposta:
-
-
-
-
-
+a. I, II e III.
+b. II e III, apenas.
+c. I, apenas.
+d. I e III, apenas.
+e. I e II, apenas.
 ## Na prática
 As tecnologias relacionadas à inteligência artificial (IA) são um diferencial estratégico essencial para as organizações modernas, uma vez que permitem a criação de vantagens competitivas reais. Ao simular funções associadas à inteligência humana, como raciocínio, aprendizagem e solução de problemas, a IA oferece um suporte especializado indispensável para a tomada de decisão. Esse suporte contribui para a otimização de diversos processos organizacionais.
 

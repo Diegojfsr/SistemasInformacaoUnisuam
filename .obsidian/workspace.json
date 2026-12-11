@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paradigmas de Programação/Unidade3.3-Ferramentas e métricas Web 2.0 e Mídia Social.md",
+                "file": "Paradigmas de Programação/Unidade3.2-E-business e Comércio Eletrônico.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,12 +198,12 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "7f939dd515da77f2",
+  "active": "720fba4a67858fc5",
   "lastOpenFiles": [
+    "Paradigmas de Programação/Unidade3.3-Ferramentas e métricas Web 2.0 e Mídia Social.md",
     "Modelagem e Desenvolvimento de Banco de Dados/Unidade1.2-Sistemas Gerenciadores de Banco de Dados.md",
     "Modelagem e Desenvolvimento de Banco de Dados/Atividades Avaliativas1-Escrita e Reflexão.md",
     "Paradigmas de Programação/Unidade1.1-Fundamentos da tecnologia da informação.md",
-    "Paradigmas de Programação/Unidade3.3-Ferramentas e métricas Web 2.0 e Mídia Social.md",
     "Paradigmas de Programação/Unidade3.2-E-business e Comércio Eletrônico.md",
     "Paradigmas de Programação/Unidade3.1-Planejamento Estratégico de TI.md",
     "Paradigmas de Programação/Unidade2.4-OS PILARES DE SUSTENTAÇÃO DA GOVERNANÇA CORPORATIVA..md",

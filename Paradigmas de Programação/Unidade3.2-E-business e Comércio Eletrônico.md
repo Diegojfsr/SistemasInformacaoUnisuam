@@ -220,4 +220,29 @@ Alegre: Bookman, 2013.
 Banco de imagens Stockfresh.
 SAGAH, 2015.
 
-
+## EQUIPE SAGAH
+Coordenador(a) de Curso
+Neuza Maria Belo
+Professor(a)
+Eduardo C. Melo
+Gerente
+Neuza Belo
+Coordenadora de Projetos
+Renata Figueira
+Analista Metodológica
+Elisângela Silva
+Renata Figueira
+Designer Instrucional
+Cristhiane Maurício Cornélio
+Arlene Souza
+Web Designers
+Fábio Gomes
+Maria Cláudia Müller
+Clarice Ribeiro
+Kívia Bueno
+Editores de Áudio e Vídeo
+Átila Santos
+Willian Sidney
+Revisora Gramatical
+Diana Amendoeira de Oliveira
+Daniela de Souza França

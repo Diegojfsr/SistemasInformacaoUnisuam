@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
+                "file": "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II"
+              "title": "Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I"
             }
           }
         ],
@@ -139,7 +139,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
+                "file": "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -214,8 +214,8 @@
   },
   "active": "9419dcad590fbd55",
   "lastOpenFiles": [
-    "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
     "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
+    "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
     "Paradigmas de Programação/Unidade4.1-Infraestrutura de TI e Sistemas de Suporte II.md",
     "Paradigmas de Programação/Unidade3.3-Ferramentas e métricas Web 2.0 e Mídia Social.md",
     "Paradigmas de Programação/Unidade3.1-Planejamento Estratégico de TI.md",

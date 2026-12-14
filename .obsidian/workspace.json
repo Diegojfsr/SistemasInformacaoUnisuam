@@ -48,9 +48,23 @@
               "icon": "lucide-file",
               "title": "Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I"
             }
+          },
+          {
+            "id": "9419dcad590fbd55",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -125,7 +139,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
+                "file": "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,10 +212,11 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "f74d2343efef62e5",
+  "active": "9419dcad590fbd55",
   "lastOpenFiles": [
-    "Paradigmas de Programação/Unidade4.1-Infraestrutura de TI e Sistemas de Suporte II.md",
     "Paradigmas de Programação/Unidade4.2-Segurança em TI, Crimes, Conformidade e Continuidade I.md",
+    "Paradigmas de Programação/Unidade4.3-Segurança em TI, Crimes, Conformidade e Continuidade II.md",
+    "Paradigmas de Programação/Unidade4.1-Infraestrutura de TI e Sistemas de Suporte II.md",
     "Paradigmas de Programação/Unidade3.3-Ferramentas e métricas Web 2.0 e Mídia Social.md",
     "Paradigmas de Programação/Unidade3.1-Planejamento Estratégico de TI.md",
     "Paradigmas de Programação/Unidade3.2-E-business e Comércio Eletrônico.md",
@@ -226,7 +241,6 @@
     "Extensão 4/Unidade1.3-Orientações sobre as avaliações.md",
     "Extensão 4/Unidade1.2-Cronograma de Atividades.md",
     "Extensão 4",
-    "Extensão 3/Unidade1.4-Encontro online Apresentação da Disciplina.md",
     "Extensão 3/Apresentação e Orientações",
     "Extensão 3",
     "Paradigmas de Programação",

@@ -144,6 +144,9 @@ b. A asserção I é uma proposição falsa, e a II é uma proposição verdadei
 c. As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.
 d. As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I.
 e. Tanto a asserção I quanto a asserção II são proposições falsas.
+
+✅ A alternativa correta é: E.
+
 #### Questão 2
 O objetivo central da inteligência artificial (IA) é imitar capacidades e comportamentos humanos em arquiteturas computacionais, organizando-se em três pilares fundamentais: a ciência cognitiva, as interfaces naturais e a robótica. Cada um desses domínios fornece ferramentas especializadas que permitem aos sistemas de informação processar dados, interagir com usuários e executar tarefas motoras, traduzindo a complexidade do raciocínio e da percepção humana em execuções técnicas eficientes e integradas.
 Analise os itens a seguir e assinale a alternativa que apresenta somente exemplos de aplicações da ciência cognitiva. 
@@ -153,6 +156,9 @@ b. Lógica fuzzy, locomoção e navegação.
 c. Linguagem natural, reconhecimento da voz e realidade virtual.
 d. Percepção visual, tato e destreza.
 e. Agentes inteligentes, sistemas especialistas e interfaces multissensoriais.
+
+✅ A alternativa correta é: A.
+
 #### Questão 3
 A evolução da IA impulsionou o desenvolvimento de sistemas de aprendizado de máquina e aprendizado profundo especializados no reconhecimento de padrões complexos. Esses algoritmos estruturam-se em camadas de processamento (entrada, ocultas e saída), ompostas por nós que funcionam de maneira análoga a interruptores biológicos, ativando-se conforme a alimentação dos dados. Nesse fluxo sequencial, a saída de cada camada torna-se instantaneamente a entrada para a camada subsequente, permitindo que a informação seja refinada progressivamente desde a recepção dos dados iniciais até o resultado final. Seus algoritmos também dependem de dados de treinamento para aprender e melhorar sua precisão ao longo do tempo.
 Qual tecnologia IA está sendo mencionada aqui?​​​​​​​
@@ -162,6 +168,9 @@ b. Algoritmos genéticos.
 c. Robótica.
 d. Realidade virtual.
 e. Redes neurais artificiais.
+
+✅ A alternativa correta é: E.
+
 #### Questão 4
 A inteligência artificial (IA) consolidou-se como um pilar de transformação digital nas organizações contemporâneas, simulando processos cognitivos como o raciocínio e a aprendizagem para otimizar a tomada de decisão estratégica. No ambiente corporativo, a aplicação dessas ferramentas abrange diversos domínios funcionais.
 Sobre a aplicação de tecnologias de IA no ambiente organizacional, analise as afirmações a seguir.
@@ -175,6 +184,9 @@ b. I, II e III.
 c. I, apenas.
 d. I e II, apenas.
 e. II e III, apenas.
+
+✅ A alternativa correta é: B.
+
 #### Questão 5
 A inteligência artificial (IA) atua como um pilar de inovação nas organizações ao buscar replicar ou simular a inteligência humana em máquinas. Entre suas áreas de aplicação, destaca-se a de interfaces naturais, em que a realidade virtual apresenta-se como uma de suas tecnologias. 
 Sobre a aplicação e as características da tecnologia de realidade virtual nas empresas, analise as afirmações a seguir.
@@ -188,6 +200,10 @@ b. II e III, apenas.
 c. I, apenas.
 d. I e III, apenas.
 e. I e II, apenas.
+
+✅ A alternativa correta é: D.
+
+
 ## Na prática
 As tecnologias relacionadas à inteligência artificial (IA) são um diferencial estratégico essencial para as organizações modernas, uma vez que permitem a criação de vantagens competitivas reais. Ao simular funções associadas à inteligência humana, como raciocínio, aprendizagem e solução de problemas, a IA oferece um suporte especializado indispensável para a tomada de decisão. Esse suporte contribui para a otimização de diversos processos organizacionais.
 

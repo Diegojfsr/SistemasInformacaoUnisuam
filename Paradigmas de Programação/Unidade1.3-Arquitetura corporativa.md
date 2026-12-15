@@ -91,6 +91,8 @@ d. O objetivo da arquitetura corporativa é desenvolver softwares internamente c
 
 e. Serviços Web e Sistemas Abertos são áreas pertencentes ao componente da arquitetura corporativa chamado “Arquitetura da informação”.
 
+✅ A alternativa correta é: B.
+
 #### Questão 2
 A arquitetura de infraestrutura inclui o equipamento de hardware, software e de telecomunicações que, quando combinados, fornecem uma base capaz de apoiar as metas da organização. Assim como as mudanças organizacionais, seus sistemas devem permitir mudanças para sustentar operações. Os sistemas que não conseguem se adaptar às mudanças organizacionais podem prejudicar bastante a capacidade de operação da empresa.
 Em relação às principais características de uma arquitetura de infraestrutura sólida, analise as afirmações a seguir:
@@ -105,6 +107,8 @@ c. III.
 d. II e III.
 e. I e II.
 
+✅ A alternativa correta é: A.
+
 #### Questão 3
 A arquitetura de aplicação determina como os aplicativos integram-se e relacionam-se entre si. Os avanços na integração da tecnologia – principalmente serviços web e sistemas abertos – estão proporcionando novas formas para projetar arquiteturas corporativas mais ágeis e mais responsivas, que oferecem o tipo de valor que as empresas necessitam. Com essas novas arquiteturas, a TI pode criar recursos de negócios de forma mais rápida e mais barata. Considerando as características básicas da arquitetura de aplicação, identifique a afirmação CORRETA:
 Selecione a resposta:
@@ -117,6 +121,8 @@ c. Código aberto se refere à capacidade que determinados programas apresentam 
 d. Os serviços web abrangem todas as tecnologias que são usadas para transmitir e processar informação por meio de uma rede, mais especificamente a internet.
 
 e. Um sistema aberto é um termo geral e amplo que descreve softwares que são distribuídos sem custos e com o código-fonte disponibilizado em conjunto.
+
+✅ A alternativa correta é: D.
 
 #### Questão 4
 A Arquitetura Orientada a Serviços - Service Oriented Architecture (SOA) é uma abordagem arquitetural da TI orientada aos negócios. Um de seus papéis é sustentar a integração de um negócio como serviços (ou tarefas) conectados ou interativos. A SOA auxilia as empresas a inovar a partir da garantia de que os sistemas podem se adaptar para suportar as rápidas necessidades dos negócios. Dessa forma, analise as afirmações a seguir que tratam a respeito da SOA:
@@ -131,6 +137,8 @@ c. III.
 d. I e II.
 e. II e III.
 
+✅ A alternativa correta é: C.
+
 #### Questão 5
 A virtualização é uma estrutura de divisão dos recursos de um computador em vários ambientes de execução. É uma forma de aumentar os recursos físicos para maximizar investimento em hardware. Geralmente, esse processo é feito com um software de virtualização rodando em uma unidade física que imita múltiplos hardwares.
 Analise os itens a seguir sobre virtualização e identifique a afirmação CORRETA:
@@ -144,6 +152,8 @@ c. Em qualquer ambiente de utilização, as tecnologias de virtualização garan
 d. Em um ambiente virtualizado, as funções lógicas da computação, armazenamento e rede são separadas de suas funções físicas.
 
 e. O ponto negativo da virtualização é que ela torna a arquitetura de TI mais complexa.
+
+✅ A alternativa correta é: D.
 
 ## Na prática
 

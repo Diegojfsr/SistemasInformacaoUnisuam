@@ -157,6 +157,8 @@ c. Reduzir preços por meio do corte de custos de produção caracteriza a estra
 d. Criar produtos com características únicas e alto valor percebido define a estratégia de liderança em custos.
 e. Entrar em novos mercados e ampliar a linha de produtos são formas de aplicar a estratégia de crescimento empresarial.
 
+✅ A alternativa correta é: E.
+
 #### Questão 2
 No ambiente empresarial competitivo, a TI tem papel estratégico. Seu uso adequado pode apoiar diferentes abordagens competitivas, como aliança, crescimento, inovação, liderança em custos e diferenciação. A escolha da estratégia a ser seguida depende dos objetivos da empresa e do uso que ela faz das tecnologias disponíveis.
 Analise o caso descrito a seguir:
@@ -172,6 +174,8 @@ b. I e III.
 c. II e III.
 d. I.
 e. I, II e III.
+
+✅ A alternativa correta é: C.
 
 #### Questão 3
 Mais do que um conjunto de ferramentas operacionais, a TI pode exercer um papel estratégico nas organizações, contribuindo diretamente para o alcance de seus objetivos e diferenciação no mercado. Para isso, é necessário que a TI esteja alinhada às decisões de negócio e às metas organizacionais.
@@ -189,6 +193,7 @@ d. A integração entre TI e planejamento organizacional deve concentrar-se apen
 
 e. O alinhamento entre a TI e os objetivos empresariais visa a eliminar a competição no setor, com produtos superiores que inviabilizem a presença de concorrentes.
 
+✅ A alternativa correta é: B.
 
 #### Questão 4
 A busca por vantagem competitiva pode levar as organizações a repensarem profundamente como suas atividades são executadas. Uma das abordagens utilizadas para promover melhorias é a revisão estruturada dos processos internos, com foco em desempenho, qualidade e atendimento. Esse tipo de iniciativa exige planejamento, visão estratégica e uso de recursos adequados, como a TI.
@@ -205,6 +210,9 @@ b. II.
 c. III.
 d. II e III.
 e. I e III.
+
+✅ A alternativa correta é: B.
+
 #### Questão 5
 As organizações podem adotar diferentes estratégias competitivas, de acordo com suas metas e seus diferenciais. A estratégia de diferenciação visa a destacar produtos ou serviços com características únicas e percebidas como valiosas pelo cliente. A TI pode contribuir para essa diferenciação, ao possibilitar personalização, agilidade e inovações nos processos e na entrega de valor.
 Analise o caso descrito a seguir:
@@ -220,6 +228,10 @@ b. as asserções I e II são verdadeiras, mas a II não é uma justificativa da
 c. a asserção I é verdadeira, e a II é falsa.
 d. a asserção I é falsa, e a II é verdadeira.
 e. as asserções I e II são proposições falsas.
+
+✅ A alternativa correta é: C.
+
+
 ## Na prática
 A análise de dados tem-se consolidado como uma das ferramentas mais poderosas para apoiar a gestão em diferentes áreas do conhecimento (Hoek, 2024). Em um cenário em que as organizações produzem diariamente enormes quantidades de informações, a capacidade de transformar esses dados em conhecimento estratégico representa um diferencial competitivo importante (Pettinger et al., 2022). Empresas e instituições que dominam esse processo conseguem reduzir custos, otimizar processos, aumentar a eficiência de suas operações e, principalmente, oferecer melhores experiências aos usuários e clientes.
 

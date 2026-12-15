@@ -168,6 +168,8 @@ d. Dados são as decisões de marketing, a informação é a filtragem dos produ
 
 e. Dados representam a interpretação dos resultados, a informação é a execução das estratégias e o conhecimento é o registro em banco de dados.
 
+✅ A alternativa correta é: B.
+
 #### Questão 2
 A adoção de recursos tecnológicos em processos internos transforma profundamente a dinâmica operacional de uma empresa. No entanto, nem todo investimento em TI se traduz automaticamente em ganho de produtividade ou eficiência. Diante disso, analise este cenário:
 Uma empresa do setor logístico implantou um sistema de rastreamento em tempo real, o que permitiu que clientes acompanhem suas entregas pelo site.
@@ -182,6 +184,8 @@ c. Maior agilidade no tratamento das informações de rastreamento a partir de m
 d. Interação com os clientes melhorada pelas redes sociais, com a integração do sistema de rastreamento com ações de marketing digital.
 
 e. Garantia de estabilidade e confiança no acesso ao sistema de rastreamento pelos clientes pelo reforço da segurança da rede interna com firewall.
+
+✅ A alternativa correta é: A.
 #### Questão 3
 Métricas bem-definidas permitem avaliar se a tecnologia da informação está contribuindo para atingir os objetivos estratégicos da organização. Indicadores como tempo de resposta, disponibilidade e taxa de erros são fundamentais para identificar gargalos e propor melhorias. Assim, considere o seguinte:
 Uma empresa de comércio eletrônico utiliza métricas de TI para avaliar o desempenho de seu site.
@@ -194,6 +198,7 @@ c. Porcentagem de uptime mensal do servidor.
 d. Número de novos clientes cadastrados.
 e. Custo médio por clique em campanhas digitais.
 
+✅ A alternativa correta é: C.
 #### Questão 4
 Métricas de TI são ferramentas essenciais para mensurar desempenho, otimizar recursos e alinhar tecnologia e estratégia. O entendimento preciso dessas métricas é indispensável para o sucesso organizacional.
 Classifique como V (verdadeiro) ou F (falso) as afirmações a seguir sobre métricas de TI e sua relação com o sucesso dos negócios:
@@ -211,6 +216,8 @@ c. F — V — F — F — V.
 d. V — V — F — F — F.
 e. V — F — V — V — F.
 
+✅ A alternativa correta é: E.
+
 #### Questão 5
 Compreender os conceitos essenciais da tecnologia da informação é fundamental para seu uso estratégico nas organizações. Essa compreensão envolve conhecer a função de cada componente e a forma como interagem para transformar dados em informação útil.
 Analise as informações a seguir:
@@ -226,6 +233,8 @@ b. II e IV.
 c. I  e IV.
 d. II, III e V.
 e. II, IV e V.
+
+✅ A alternativa correta é: D.
 
 ## Na prática
 

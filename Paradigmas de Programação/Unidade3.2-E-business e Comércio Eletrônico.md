@@ -110,6 +110,7 @@ d. Este novo modelo de negócios vem sendo muito utilizado em pequenas e médias
 
 e. O comércio eletrônico tradicional envolve exclusivamente processos de compras via Internet ou redes corporativas privadas.
 
+✅ A alternativa correta é: A.
 
 #### Questão 2
 As recentes tecnologias da web e das redes sem fio, em conjunto com a criação de lojas online de aplicativos, possibilitam oportunidades para o surgimento de empresas e novas formas de se fazer negócio no ambiente virtual. O comércio eletrônico tem aproveitado essa nova estrutura para se expandir, alcançando desde usuários comuns, interessados em apenas fazer compras em sites, até usuários corporativos, como empresas participantes de leilões eletrônicos em ambientes virtuais de órgãos governamentais. O comércio eletrônico é universal e diversificado, permitindo tanto a participação de empresas e de usuários quanto de agentes governamentais. Analise as afirmativas a seguir que tratam dos tipos básicos de transações de comércio eletrônico:
@@ -127,6 +128,7 @@ c. III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: B.
 
 #### Questão 3
 Um dos maiores desafios das empresas que desejam operar no ambiente virtual é integrar os sistemas de comércio eletrônico com outros sistemas empresariais já utilizados pelos funcionários da organização em suas tarefas rotineiras. Além disso, é fundamental integrar essa nova plataforma tecnológica para atender, ao mesmo tempo, as necessidades empresariais relacionadas com o comércio eletrônico e as necessidades dos clientes que irão utilizá-las. A figura abaixo apresenta um esquema do modelo de comércio eletrônico. É importante lembrar que um modelo de negócio corresponde à forma pela qual a empresa gera lucro.
@@ -147,6 +149,7 @@ d. O CRM (Customer Relationship Management) é um serviço de suporte utilizado 
 
 e. Os mercados eletrônicos funcionam a partir da atuação de intermediários privados, pois os agentes públicos não podem atuar em ambientes virtuais devido a seu regime de trabalho.
 
+✅ A alternativa correta é: A.
 
 #### Questão 4
 Um dos principais objetivos do comércio eletrônico é simplificar e automatizar o máximo de processos de negócio quanto for possível. Para que isso se torne uma realidade, e os novos processos de negócio estejam aderentes à estratégia organizacional, o modelo de comércio eletrônico a ser adotado pela empresa precisa ser bem planejado e estar completamente adequado à sua realidade. Em outras palavras, de nada adianta a empresa construir um ambiente virtual para realização de leilões online se ela não for trabalhar com esse modelo de comércio eletrônico como parte de sua estratégia. Analise as afirmativas a seguir sobre os diferentes modelos de negócio eletrônicos:
@@ -163,6 +166,7 @@ c. II e III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: B.
 
 #### Questão 5
 Considere que você foi contratado pela empresa Penta S.A., atuante no ramo de marketing esportivo, como consultor externo pelos próximos seis meses. Sua principal atribuição é elaborar o planejamento da implantação de um modelo de comércio eletrônico para a empresa, que pretende oferecer serviços relacionados com sua área de atuação para governos e órgãos públicos. Neste contexto, o tipo de transação de comércio eletrônico mais indicado para a organização é o:
@@ -174,6 +178,7 @@ c. Business to Government (B2G).
 d. Customer to Government (C2G).
 e. Government to Business (G2B).
 
+✅ A alternativa correta é: C.
 
 ## Na prática
 

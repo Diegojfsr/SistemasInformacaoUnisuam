@@ -106,6 +106,7 @@ d. Opções recentes de terceirização envolvem a computação em nuvem e o sof
 
 e. Os orçamentos e propostas de projetos terceirizados são conhecidos nas organizações como contratos de nível de serviço (Service-Level Agreement – SLA).
 
+✅ A alternativa correta é: D.
 
 #### Questão 2
 A principal preocupação da governança de TI está relacionada à garantia de que os investimentos da empresa em tecnologia realmente agreguem valor aos negócios. Nesse sentido, a gestão de desempenho de TI corresponde à maior parte da governança, sendo que suas funções incluem tarefas como a verificação do alcance dos objetivos estratégicos da TI, a revisão do desempenho e a avaliação do nível de contribuição da TI aos negócios. Analise as afirmações a seguir que tratam dos três objetivos que devem ser cumpridos para que a TI agregue o valor esperado:
@@ -122,6 +123,7 @@ c. II e III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: B.
 
 #### Questão 3
 A governança de TI faz parte de uma atividade de governança corporativa mais ampla, mas que tem seu foco próprio e específico. Os benefícios de uma governança de TI eficazes são a redução de custos e de danos causados por falhas de TI, mais trabalho em equipe e mais confiança no uso da TI e nas pessoas que fornecem tais serviços. Em relação às cinco áreas fundamentais controladas pela governança de TI, marque a alternativa CORRETA.
@@ -137,6 +139,7 @@ d. A gestão de riscos assegura que a organização seja projetada para obter o 
 
 e. O suporte à estratégia assegura que os processos estejam em conformidade para garantir que os riscos foram adequadamente administrados.
 
+✅ A alternativa correta é: B.
 
 #### Questão 4
 É importante que as empresas determinem o uso, o valor e o impacto de TI para identificar oportunidades que criem valor e suportem a visão estratégica. As vantagens competitivas são obtidas por empresas ao fornecer valor real ou valor percebido aos clientes. Para determinar como a TI pode proporcionar a vantagem competitiva, a empresa precisa, principalmente, saber como as tecnologias podem agregar valor a suas diversas áreas de negócio. É neste contexto que entra a ideia de alinhamento entre a TI e a estratégia de negócios da empresa. Este alinhamento é uma atividade de gestão, que tem sua complexidade aumentada de acordo com as mudanças estruturais das organizações e com a intensidade do uso de tecnologias. Analise os itens a seguir, que são considerados fatores para melhorar o alinhamento da TI com a estratégia de negócios da empresa:
@@ -152,6 +155,7 @@ c. III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: A.
 
 #### Questão 5
 O planejamento estratégico de TI pode ser realizado em diversas períodos, tais como anual, trimestral ou semestral. Entretanto, é importante que este planejamento seja elaborado seguindo orientações padronizadas de um processo definido para a organização, garantindo, assim, o alinhamento da TI. Além disso, a empresa precisa reexaminar com frequência sua estratégia de TI, porque os objetivos estratégicos sofrem diversas mudanças com o tempo, precisando que seja mantido o alinhamento da TI à estratégia de negócios. O processo de planejamento de TI gera, como resultado principal, uma estratégia formal ou uma reavaliação do portfólio de recursos de TI já existente, de acordo com a periodicidade definida. Em relação ao processo de planejamento estratégico de TI, marque a alternativa CORRETA.
@@ -167,6 +171,7 @@ d. O portfólio de aplicações lista importantes recursos dos projetos, incluin
 
 e. Uma importante tarefa dos comitês diretivos de TI é o estabelecimento de medidas de desempenho para o departamento de tecnologias e a observação do seu cumprimento.
 
+✅ A alternativa correta é: E.
 
 ## Na prática
 

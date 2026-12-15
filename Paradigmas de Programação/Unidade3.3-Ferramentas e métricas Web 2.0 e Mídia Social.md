@@ -93,6 +93,7 @@ c. número de instalações do aplicativo pelos usuários.
 d. número de visitantes únicos na página da empresa.
 e. tempo médio entre postagens relevantes.
 
+✅ A alternativa correta é: C.
 
 #### Questão 2
 Mais do que apenas utilizar os ambientes virtuais, os usuários querem participar da sua construção. Entretanto, para que isso se torne realidade, as empresas precisam desenvolver suas estratégias de mídias sociais considerando as características próprias das tecnologias de Web 2.0. O objetivo principal do uso dessas tecnologias é a criação de um espaço onde os usuários, sejam eles funcionários da empresa, clientes ou visitantes, tenham liberdade para colaborar e trocar conhecimentos.
@@ -110,6 +111,7 @@ c. III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: A.
 
 #### Questão 3
 Em termos de tecnologia da informação, é muito difícil prever se determinada ferramenta ou recurso terá sucesso. São diversas variáveis que podem fazer com que a adoção de determinada tecnologia seja ampla pelo mercado, assim como existem inúmeros fatores que fazem com que esta mesma tecnologia não tenha a esperada aceitação por parte das empresas e usuários finais. No caso da web e das mídias sociais, especialmente em função de utilizarem tecnologias recentes, é mais difícil ainda elaborar qualquer afirmação sobre como será o seu futuro. Apesar disso, estudiosos e empresas já estão planejando a próxima revolução digital, inclusive nomearam esse evento de “Web 3.0”.
@@ -122,6 +124,7 @@ c. Ícones estilizados para aumentar a facilidade de uso.
 d. Linguagens de programação estruturada.
 e. Web Semântica.
 
+✅ A alternativa correta é: E.
 
 #### Questão 4
 Apesar de a tecnologia da web estar em constante evolução e sempre apresentar inovações frente aos desafios modernos, algumas barreiras ainda precisam ser superadas para que os usuários realmente consigam ter uma web rica em informação. Mais do que isso, uma web onde as informações estejam armazenadas de forma segura e sejam facilmente encontradas pelos usuários quando necessário.
@@ -139,6 +142,7 @@ c. II e III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: B.
 
 #### Questão 5
 A administração depende de mensurações focadas em dados (ou métricas). As empresas frequentemente executam procedimentos para avaliar a eficácia e a efetividade de suas atividades. Como parte de um processo de planejamento estratégico, as empresas identificam metas, objetivos, estratégias e táticas. Dessa forma, elas identificam e se focam naquelas atividades que levam aos ganhos e rendimentos e reduzem sua ênfase em atividades que não ajudam os objetivos da empresa.
@@ -156,6 +160,7 @@ d. Em função do grande número de aplicações possíveis envolvendo mídias s
 
 e. Os painéis de desempenho representados pelos dashboards não satisfazem as necessidades dos gestores em relação às métricas de mídias sociais, pois demandam ferramentas específicas de monitoramento.
 
+✅ A alternativa correta é: D.
 
 ## Na prática
 

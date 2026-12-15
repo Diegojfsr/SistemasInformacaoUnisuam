@@ -100,6 +100,9 @@ b. Compreender as necessidades, os interesses e as atitudes das pessoas a fim de
 c. Mobilizar conhecimentos, métodos e equipamentos para cumprir as tarefas dentro de seu campo de especialidade.
 d. Entender do negócio e de ferramentas de gestão.
 e. Entender de gestão de pessoas e de processos.
+
+✅ A alternativa correta é: A.
+
 #### Questão 2
 O planejamento realizado no nível estratégico, ou institucional, de uma organização tem por objetivo entender as ameaças e as oportunidades ambientais disponíveis para a empresa, bem como as suas capacidades internas (recursos e potencialidades), a fim de transformá-las em oportunidades de negócio. Assinale a alternativa que considera as características do planejamento no nível estratégico.
 Selecione a resposta:
@@ -108,6 +111,8 @@ b. É elaborado pelo nível médio da organização, compreende um horizonte de 
 c. É elaborado pelo nível baixo da organização, compreende um horizonte de curto prazo, comporta um nível baixo de incerteza.
 d. É elaborado e apresentado à organização pelo(s) acionista(s) da empresa devido a sua grande importância para os resultados dos negócios.
 e. É elaborado pela direção da organização e estabelece planos de ação para serem adotados por todas as áreas da organização.
+
+✅ A alternativa correta é: A.
 
 #### Questão 3
 A administração no seu nível tático pode ser descrita como o desdobramento da estratégia e dos objetivos organizacionais em cada unidade de negócios ou departamento. Dessa forma, a área financeira terá seu plano tático financeiro, assim como o RH, o marketing e assim por diante. Escolha a alternativa que assinala a responsabilidade pela elaboração da administração em seu nível tático.
@@ -118,6 +123,8 @@ c. Gerência.
 d. Assessores.
 e. Operários.
 
+✅ A alternativa correta é: C.
+
 #### Questão 4
 Segundo Maximiano (2009), para realizar os objetivos organizacionais é preciso definir quais atividades devem ser executadas e quais recursos são necessários para a execução das atividades. Escolha a alternativa que indica o nível em que essas ações são efetuadas.
 Selecione a resposta:
@@ -127,6 +134,8 @@ c. Tático.
 d. Institucional.
 e. Funcional.
 
+✅ A alternativa correta é: B.
+
 #### Questão 5
 De acordo com Oliveira (2009, p. 19), a administração em seu nível tático é desenvolvida pelos níveis intermediários das empresas e tem como principal finalidade a utilização eficiente dos recursos disponíveis para o alcance de objetivos previamente fixados, segundo uma estratégia predeterminada, bem como de políticas orientativas para o processo decisório da empresa. São atividades inerentes ao nível tático da organização:
 Selecione a resposta:
@@ -135,6 +144,8 @@ b. Ações e operações.
 c. Cronogramas e fluxogramas.
 d. Matriz SWOT e BSC.
 e. Planejamento estratégico.
+
+✅ A alternativa correta é: A.
 
 ## Na prática
 

@@ -81,6 +81,8 @@ c. Transparência.
 d. Diligência.
 e. Responsabilidade corporativa.
 
+✅ A alternativa correta é: B.
+
 #### Questão 2
 Uma empresa que adote os pilares de sustentação da governança corporativa como base para o seu sistema de governança deverá ter:
 Selecione a resposta:
@@ -89,6 +91,8 @@ b. Aumento do custo de capital.
 c. Redução do custo de capital.
 d. Mais conflitos de agência.
 e. Menor liquidez das ações.
+
+✅ A alternativa correta é: C.
 
 #### Questão 3
 Os pilares de governança corporativa visam, dentre outros aspectos, a ............. os conflitos de interesses entre as partes interessadas, a ................ o grau de informações relevantes disponibilizadas ao mercado e, por fim, a .................. o valor e a longevidade da organização.
@@ -99,6 +103,9 @@ b. Aumentar; reduzir; maximizar.
 c. Reduzir; reduzir; maximizar.
 d. Aumentar; reduzir; minimizar.
 e. Reduzir; aumentar; maximizar.
+
+✅ A alternativa correta é: E.
+
 #### Questão 4
 As evidências empíricas no Brasil, conforme sintetizadas por Leal (2014), indicam que a qualidade das práticas de governança corporativa no ambiente empresarial resulta em:
 Selecione a resposta:
@@ -108,6 +115,7 @@ c. Menor valor de mercado ou redução no endividamento líquido.
 d. Maior ativo circulante ou melhora nas margens de lucro.
 e. Maior valor de mercado ou maior probabilidade de sobrevivência.
 
+✅ A alternativa correta é: A.
 
 #### Questão 5
 Um dos quatro pilares de sustentação da governança corporativa é:
@@ -117,6 +125,8 @@ b. Liderança.
 c. Melhoramento contínuo.
 d. Prestação de contas.
 e. Ética nos negócios.
+
+✅ A alternativa correta é: D.
 
 
 ## Na prática

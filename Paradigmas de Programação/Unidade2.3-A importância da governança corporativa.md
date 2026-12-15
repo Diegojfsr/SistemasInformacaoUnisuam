@@ -83,6 +83,8 @@ c. Acionistas.
 d. Poder Público.
 e. Intermediários.
 
+✅ A alternativa correta é: C.
+
 #### Questão 2
 Qual das alternativas apresenta três importantes tópicos para o embasamento da Governança Corporativa?
 Selecione a resposta:
@@ -91,6 +93,8 @@ b. Política de preços agressiva, relação com stakeholders e ampliação da p
 c. Concepção estratégica, relação com stakeholders e foco no cliente.
 d. Relacionamento com cliente, controle de custos austero e concepção estratégica.
 e. Orientação de mercado, gestão da concorrência e relacionamento com stakeholders.
+
+✅ A alternativa correta é: A.
 
 #### Questão 3
 A partir das definições de Kaplan e Norton (1997), as medidas de desempenho organizacional são enfatizadas considerando quatro dimensões que os autores chamam de perspectivas. Quais são elas?
@@ -101,6 +105,8 @@ c. a) financeira; b) clientes; c) inovação; d) processos.
 d. a) sustentabilidade; b) clientes; c) processos; d) aprendizado e conhecimento.
 e. a) mercadológica; b) clientes; c) processos; d) sustentabilidade.
 
+✅ A alternativa correta é: A.
+
 #### Questão 4
 A visão de Kaplan e Norton (1997), compartilhada e complementada também por outros autores, considera que a sobrevivência de uma organização depende especificamente de:
 Selecione a resposta:
@@ -109,6 +115,8 @@ b. Uma gestão financeira adequada.
 c. Uma permanente análise da concorrência.
 d. Um sistema de gestão e medição de desempenho com base na definição das estratégias.
 e. Um controle de custos austero.
+
+✅ A alternativa correta é: D.
 
 #### Questão 5
 Harrington (1993) alega que as medições devem ser baseadas principalmente na eficiência e na eficácia. De acordo com o autor, a alternativa que melhor representa a definição conjunta desses dois termos é:
@@ -119,6 +127,7 @@ c. A eficiência remete à relação com stakeholders e seus desdobramentos junt
 d. A eficiência faz alusão à perfomance financeira da organização no que tange ao alcance dos resultados estipulados e ao controle orçamentário, e a eficácia, ao cumprimento de metas.
 e. A eficiência se refere à utilização dos recursos demandados pela atividade para a geração da saída do processo. Já a eficácia indica o quanto a(s) saída(s) da(s) atividade(s) satisfaz(em) as expectativas do cliente.
 
+✅ A alternativa correta é: E.
 
 
 

@@ -122,6 +122,7 @@ c. Erro operacional relacionado à configuração dos perfis de usuário.
 d. Violação de segurança decorrente de acesso não autorizado às informações.
 e. Incidente de continuidade dos negócios provocado por falha de infraestrutura.
 
+✅ A alternativa correta é: D.
 
 #### Questão 2
 Embora frequentemente utilizados em conjunto, autenticação e autorização têm funções distintas no controle de acesso aos sistemas. Enquanto um mecanismo confirma a identidade do usuário, o outro define quais recursos poderão ser utilizados após essa confirmação. Com base nessa distinção, analise a situação apresentada a seguir.
@@ -141,6 +142,7 @@ d. A validação das credenciais corresponde à conformidade, e a definição da
 
 e. A validação das credenciais corresponde à rastreabilidade, e a definição das funcionalidades corresponde à autenticação.
 
+✅ A alternativa correta é: A.
 
 #### Questão 3
 O fortalecimento dos mecanismos de autenticação é uma das principais estratégias para reduzir o risco de acessos não autorizados aos sistemas. Entre as práticas recomendadas está a autenticação multifator, que combina diferentes formas de verificação da identidade do usuário. Considerando esse cenário, analise a situação a seguir.
@@ -160,6 +162,7 @@ d. O acesso realizado com uma senha comprometida sem a apresentação de outro f
 
 e. A falta de avaliação periódica da aderência dos controles às políticas organizacionais.
 
+✅ A alternativa correta é: D.
 
 #### Questão 4
 A auditoria de segurança da informação avalia controles, processos e evidências para identificar vulnerabilidades e apoiar decisões organizacionais. Seus resultados podem orientar ações preventivas e corretivas relacionadas à capacidade de resposta e recuperação da organização. Com base nessa perspectiva, considere a seguinte situação.
@@ -179,7 +182,7 @@ d. Manter os procedimentos existentes e utilizar os resultados como registro par
 
 e. Substituir os testes dos planos de continuidade pela análise periódica dos relatórios de auditoria.
 
-
+✅ A alternativa correta é: C.
 
 #### Questão 5
 A gestão da segurança da informação depende da adoção integrada de políticas, procedimentos e controles que atuem de forma preventiva e corretiva. Essas medidas visam proteger os ativos informacionais e garantir a continuidade das operações organizacionais. Considerando essa abordagem, analise a situação descrita a seguir.
@@ -199,6 +202,7 @@ d. priorizar a recuperação da infraestrutura em relação aos demais riscos qu
 
 e. fortalecer a continuidade dos negócios, reduzindo riscos e ampliando a capacidade de reação.
 
+✅ A alternativa correta é: E.
 
 ## Na prática
 

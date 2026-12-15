@@ -98,6 +98,7 @@ Ações reativas não necessitam ser especificadas em um plano de gestão de ris
 
 e. Considerando o baixo potencial de impacto dos atuais vírus de computador, a organização pode priorizar a proteção a outras formas de ataque.
 
+✅ A alternativa correta é: B.
 
 #### Questão 2
 A segurança da informação e a segurança de redes corporativas não estão relacionadas apenas com o uso de hardwares e softwares para prevenir ou reagir a incidentes. Na verdade, toda e qualquer defesa tecnológica é importante, mas a proteção aos dados e operações das empresas requer uma abordagem mais ampla, envolvendo desde a implementação de procedimentos e políticas de uso dos recursos tecnológicos até a garantia do cumprimento de leis e regulamentações governamentais. Nesse contexto, analise as afirmações a seguir:
@@ -113,6 +114,7 @@ c. II e III.
 d. I, II e III.
 e. nenhuma das afirmações.
 
+✅ A alternativa correta é: A.
 
 #### Questão 3
 A área de segurança da informação utiliza diversos termos técnicos que devem ser bem compreendidos e diferenciados pelos gestores, especialmente aqueles cuja atuação está diretamente relacionada com a proteção dos dados e redes da organização. Esse conhecimento é fundamental para que as ferramentas corretas sejam empregadas em cada situação que envolva a segurança da informação.
@@ -136,6 +138,7 @@ c. 3, 4, 1, 2.
 d. 4, 1, 3, 2.
 e. 4, 3, 1, 2.
 
+✅ A alternativa correta é: E.
 
 #### Questão 4
 Os Sistemas de Informação (SI) estão sujeitos a sofrer diversas ameaças ocasionadas tanto por agentes internos, como os funcionários, quanto por agentes externos, os cibercriminosos, por exemplo. Normalmente, essas ameaças tentam se aproveitar de vulnerabilidades existentes no ambiente tecnológico da organização. Uma classificação comumente encontrada na área de Segurança da Informação para as ameaças é relacioná-la como intencional ou não intencional, sendo esta última ainda categorizada como erro humano, riscos ambientais ou falhas nos sistemas computadorizados.
@@ -153,6 +156,7 @@ d. O uso de materiais de qualidade inferior na fabricação de computadores é u
 
 e. Um programa instalado para roubar tempo de processamento de um computador é um exemplo de ameaça não intencional.
 
+✅ A alternativa correta é: A.
 
 #### Questão 5
 Empresas de monitoramento de redes relatam que o número de ataques vem crescendo nos últimos anos, ocasionando consideráveis prejuízos, especialmente financeiros. Normalmente, os ambientes das grandes empresas e dos governos são os que mais sofrem ataques. Como a variedade de ataques é grande, a tarefa de defender o ambiente virtual é muito complexa e nem sempre consegue obter sucesso. Um ataque do tipo DoS (Denial of Service – Negação de Serviço) ocorre quando:
@@ -168,6 +172,7 @@ d. um servidor ou site recebe um número de solicitações maior do que sua capa
 
 e. um usuário exclui, deliberadamente, registros de um SI para prejudicar a execução do serviço por outros usuários.
 
+✅ A alternativa correta é: D.
 
 ## Na prática
 

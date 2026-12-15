@@ -119,6 +119,7 @@ c. Acessibilidade, dependência, maleabilidade e mantenabilidade.
 d. Adaptabilidade, assessoramento, dependência e gerenciabilidade.
 e. Adaptabilidade, dependência, gerenciabilidade e recuperação.
 
+✅ A alternativa correta é: A.
 
 #### Questão 2
 Cloud computing (computação em nuvem) é a capacidade de computação infinitamente disponível e flexível. A nuvem é tudo aquilo que está por trás da conexão. As preocupações com a largura de banda, espaço de armazenamento, poder de processamento, confiabilidade e segurança são postas de lado.
@@ -139,6 +140,7 @@ c. I.
 d. I e II.
 e. II e III.
 
+✅ A alternativa correta é: B.
 
 #### Questão 3
 Os Sistemas de Gerenciamento de Banco de Dados (SGBD) – do inglês, Data Base Management System (DBMS) – em nuvem já são utilizados e têm ainda muito potencial para atrair clientes de diversos setores da economia, não mais se limitando a grandes corporações. Sobre os SGBDs em nuvem, avalie as asserções abaixo e a relação entre elas:
@@ -153,6 +155,7 @@ c. As asserções I e II são proposições verdadeiras, e a II é uma justifica
 d. As asserções são falsas.
 e. A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
 
+✅ A alternativa correta é: C.
 
 #### Questão 4
 A computação em nuvem torna mais fácil o uso de serviços que, no passado, teriam sido classificados como software e seria necessária sua compra, instalação e manutenção em diversas máquinas individuais. Considerando os diversos modelos de fornecimento dos serviços na nuvem, marque a alternativa que apresenta a conceituação correta:
@@ -168,6 +171,7 @@ d. Telecomunicações como um serviço: neste modelo as ferramentas de desenvolv
 
 e. Tudo como um serviço: neste modelo a ideia é utilizar tudo como um serviço, englobando infraestrutura, plataforma, software, desenvolvimento e suporte.
 
+✅ A alternativa correta é: E.
 
 #### Questão 5
 A computação em nuvem é uma inovação que efetivamente auxilia as empresas em termos de infraestrutura de TI. Entretanto, ela apresenta diversos riscos que devem ser considerados pelos gestores no momento da análise da viabilidade de sua adoção. Assim sendo, marque a alternativa que apresenta um risco vinculado diretamente com a computação em nuvem:
@@ -178,6 +182,7 @@ c. Pagamento de recursos na nuvem não utilizados pela empresa.
 d. Queima de equipamentos da organização.
 e. Vazamento de informações empresariais.
 
+✅ A alternativa correta é: B.
 
 ## Na prática
 
